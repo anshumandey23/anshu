@@ -1,0 +1,9 @@
+{
+  "appId": "com.focusflow.app",
+  "appName": "FocusFlow",
+  "webDir": "www",
+  "backgroundColor": "#0f0d1a",
+  "android": {
+    "allowMixedContent": false
+  }
+}
